@@ -13,8 +13,8 @@
 		"./accent-themes/*": "./accent-themes/*"
 	},
 	"devDependencies": {
-		"@astrojs/starlight": "^0.43.2",
-		"astro": "^7.5.0"
+		"@astrojs/starlight": "^0.43.3",
+		"astro": "^7.5.1"
 	},
 	"peerDependencies": {
 		"@astrojs/starlight": ">=0.42"
